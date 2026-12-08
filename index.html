@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101713">
+  <meta name="description" content="Selecciona tus números para la rifa del Toyota Camry 2027!!!. Consulta disponibilidad y continúa por WhatsApp.">
+  <title>Paga Todo Para Todo | Toyota Camry 2027!!!</title>
+  <style>
+    :root{--ink:#101713;--muted:#68736d;--paper:#f5f6f2;--white:#fff;--gold:#d6b56d;--green:#16834a;--green-bg:#e4f5e9;--red:#c43c3c;--red-bg:#fae8e6;--line:#e4e8e1}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
+    header{background:#101713;color:#fff;border-bottom:1px solid #27312b}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;min-width:0}.brand img{width:58px;height:58px;object-fit:contain;background:#fff;border-radius:12px;padding:3px}
+    .brand strong{display:block;font-size:15px;letter-spacing:.04em}.brand small{color:#c1c9c2;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+    .nav a{font-size:13px;text-decoration:none;color:#e6eae6;margin-left:20px}
+    .hero{background:radial-gradient(circle at 80% 10%,#303a32 0,#101713 48%,#0c110e 100%);color:#fff;padding:46px 0 56px}
+    .hero-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:38px;align-items:center}
+    .eyebrow{color:var(--gold);font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:800}
+    h1{font-size:clamp(36px,5vw,62px);line-height:1.02;letter-spacing:-.045em;margin:14px 0}
+    .hero p{color:#cbd2cc;line-height:1.65;max-width:480px}
+    .price-line{display:flex;align-items:center;gap:14px;margin-top:24px;flex-wrap:wrap}
+    .price{font-size:23px;font-weight:800;color:#fff}.price small{font-size:12px;color:#cbd2cc;font-weight:500}
+    .cta{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#171a14;text-decoration:none;border:0;border-radius:999px;padding:13px 22px;font-weight:800;cursor:pointer}
+    .car-frame{position:relative}.car-frame:after{content:"";position:absolute;inset:12px -12px -12px 12px;border:1px solid #8d7950;border-radius:18px;pointer-events:none}
+    .car-frame img{width:100%;display:block;position:relative;z-index:1;border-radius:16px;aspect-ratio:1.52;object-fit:cover;box-shadow:0 24px 55px #0008}
+    .hero-note{font-size:11px!important;color:#aab4ac!important;margin-top:22px}
+    section{padding:54px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+    .section-head h2{font-size:clamp(25px,3vw,36px);letter-spacing:-.035em;margin:7px 0 0}.section-head p{color:var(--muted);max-width:480px;line-height:1.5;margin:0;font-size:14px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+    .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.stat strong{display:block;font-size:24px}.stat span{font-size:12px;color:var(--muted)}
+    .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}.dot.green{background:var(--green)}.dot.red{background:var(--red)}.dot.gold{background:var(--gold)}
+    .picker{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 12px 35px #17231808}
+    .tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}.tools input{flex:1;min-width:180px;border:1px solid #dce2da;border-radius:10px;padding:12px 14px;font:inherit;outline:none}.tools input:focus{border-color:#8c9c8e;box-shadow:0 0 0 3px #16834a15}
+    .legend{display:flex;gap:15px;flex-wrap:wrap;font-size:12px;color:var(--muted);align-items:center;margin-bottom:16px}
+    .number-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px}
+    .num{border:0;border-radius:7px;padding:9px 2px;font-size:12px;font-weight:750;cursor:pointer;min-width:0;transition:transform .12s,filter .12s}
+    .num.available{background:var(--green-bg);color:#12663b}.num.unavailable{background:var(--red-bg);color:#a92e2e;cursor:not-allowed;opacity:.9}
+    .num.selected{background:#17231b;color:#fff;outline:2px solid var(--gold);outline-offset:1px}
+    .mode-switch{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}.mode-switch button{border:1px solid var(--line);background:#f7f8f5;border-radius:999px;padding:10px 16px;font-weight:800;cursor:pointer}.mode-switch button.active{background:#17231b;color:#fff;border-color:#17231b}.suffix-panel{display:none;background:#f7f8f5;border:1px solid var(--line);border-radius:12px;padding:14px;margin:14px 0}.suffix-panel.open{display:block}.suffix-options{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.suffix-options button{width:40px;height:40px;border:1px solid #cfd8ce;border-radius:9px;background:#fff;font-weight:800;cursor:pointer}.suffix-options button:hover{background:var(--green-bg);border-color:var(--green)}.lottery-brand{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;max-width:440px}.lottery-seal{width:54px;height:54px;border-radius:50%;background:#b4201f;border:4px solid #f1f1f1;outline:2px solid #176b39;display:grid;place-items:center;color:#fff;font-weight:900;font-size:21px;flex:none}.lottery-logo{display:block;width:150px;max-width:38%;height:76px;object-fit:contain;flex:none}.lottery-brand strong{display:block;font-size:17px}.lottery-brand small{display:block;color:var(--muted);font-size:11px}.schedule{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px}.schedule-pill{background:#17231b;color:#fff;padding:12px 16px;border-radius:12px}.schedule-pill strong{display:block;font-size:19px}.schedule-pill small{color:#d5ded6;font-size:11px}
+    .num:not(:disabled):hover{filter:brightness(.96);transform:translateY(-1px)}
+    .pager{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:18px}.pager button,.secondary{background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 14px;cursor:pointer;font-weight:700}.pager button:disabled{opacity:.4;cursor:not-allowed}
+    .selection{margin-top:20px;border-top:1px solid var(--line);padding-top:18px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+    .selection strong{font-size:17px}.selection p{margin:5px 0 0;color:var(--muted);font-size:12px;line-height:1.5}.total{text-align:right}.total strong{font-size:25px;display:block}.total small{color:var(--muted)}
+    .selected-list{font-size:12px;color:#4e5b52;overflow-wrap:anywhere;margin-top:8px}
+    .actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.whatsapp{background:#16834a;color:white}.whatsapp:disabled{opacity:.45;cursor:not-allowed}
+    .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}.info-card h3{margin:0 0 10px;font-size:18px}.info-card p,.info-card li{color:#5f6a62;line-height:1.65;font-size:14px}.rule{border-left:3px solid var(--gold);padding:10px 14px;background:#faf8f1;border-radius:0 9px 9px 0;margin-top:12px;font-size:13px;line-height:1.6}
+    .example{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.example div{background:#f5f6f2;border-radius:10px;padding:14px}.example small{display:block;color:var(--muted);font-size:11px}.example strong{font-size:21px;letter-spacing:.08em}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.step b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#17231b;color:#fff;margin-bottom:12px}.step strong{display:block}.step p{font-size:13px;line-height:1.55;color:var(--muted)}
+    .notice{background:#f0eee5;border:1px solid #e6dfc8;border-radius:12px;padding:16px;color:#5e5949;font-size:12px;line-height:1.6;margin-top:20px}
+    footer{background:#101713;color:#dce2dc;padding:30px 0;margin-top:24px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot small{color:#aab4ac;line-height:1.6}.foot a{color:var(--gold);font-size:12px}
+    @media(max-width:800px){.hero-grid{grid-template-columns:1fr}.car-frame{max-width:700px}.hero{padding-top:34px}.nav nav{display:none}.info-grid{grid-template-columns:1fr}}
+    @media(max-width:540px){.wrap{width:min(100% - 24px,1160px)}section{padding:38px 0}.number-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}.num{padding:11px 2px;font-size:13px}.stats{gap:7px}.stat{padding:12px}.stat strong{font-size:19px}.stat span{font-size:10px}.picker{padding:14px}.selection{grid-template-columns:1fr}.total{text-align:left}.steps{grid-template-columns:1fr}.example{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head p{margin-top:10px}.hero-grid{gap:26px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <img src="./assets/logo-paga-todo.jpg" alt="Logo Paga Todo Para Todo" loading="eager">
+      <div><strong>PAGA TODO PARA TODO</strong><small>Rifas y oportunidades</small></div>
+    </div>
+    <nav><a href="#numeros">Elegir números</a><a href="#como-funciona">Cómo funciona</a><a href="#reglas">Modalidades</a></nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Gran premio · Próxima experiencia sobre ruedas</div>
+        <h1>Toyota Camry 2027!!!</h1>
+        <p>Elige tus números y envía tu jugada directamente a nuestro WhatsApp. Nuestro equipo confirmará la disponibilidad y te compartirá la información correspondiente.</p>
+        <div class="price-line"><div class="price">$30.000 <small>COP por número</small></div><a class="cta" href="#numeros">Elegir mis números</a></div>
+        <p class="hero-note">La selección en esta página es una solicitud. La disponibilidad definitiva debe ser confirmada por WhatsApp.</p>
+      </div>
+      <div class="car-frame"><img src="./assets/toyota-camry-se-2027.png" alt="Toyota Camry 2027" loading="eager"></div>
+    </div>
+  </section>
+
+  <section id="numeros">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="eyebrow">Tu número puede ser el elegido</div><h2>Selecciona tus números</h2></div>
+        <p>Busca un número específico o explora la tabla. Toca los números verdes para agregarlos a tu selección.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong id="availableCount">7.500</strong><span><i class="dot green"></i>Disponibles · 75%</span></div>
+        <div class="stat"><strong id="unavailableCount">2.500</strong><span><i class="dot red"></i>No disponibles · 25%</span></div>
+        <div class="stat"><strong>10.000</strong><span><i class="dot gold"></i>Números en total · 0000–9999</span></div>
+      </div>
+      <div class="picker">
+        <div class="mode-switch" role="group" aria-label="Modalidad de participación">
+          <button type="button" id="mode4" class="active" aria-pressed="true">Modalidad 4 cifras</button>
+          <button type="button" id="mode5" aria-pressed="false">Modalidad 5 cifras</button>
+        </div>
+        <p id="modeHelp" style="font-size:13px;color:var(--muted);margin:0 0 14px">Selecciona números de cuatro cifras en orden directo.</p>
+        <div class="tools">
+          <input id="searchNumber" type="text" inputmode="numeric" maxlength="4" placeholder="Buscar número (0000–9999)" aria-label="Buscar número">
+          <button class="secondary" id="clearSearch" type="button">Ver todos</button>
+        </div>
+        <div class="legend">
+          <span><i class="dot green"></i>Disponible</span>
+          <span><i class="dot red"></i>No disponible</span>
+          <span><i class="dot gold"></i>Seleccionado</span>
+        </div>
+        <div id="numberGrid" class="number-grid" aria-live="polite"></div>
+        <div id="suffixPanel" class="suffix-panel" aria-live="polite"></div>
+        <div class="pager">
+          <button id="prevPage" type="button">Anterior</button>
+          <span id="pageLabel">Página 1 de 50</span>
+          <button id="nextPage" type="button">Siguiente</button>
+        </div>
+        <div class="selection">
+          <div>
+            <strong>Números seleccionados: <span id="selectedCount">0</span></strong>
+            <p>La selección no reserva el número automáticamente. Confirma disponibilidad con nuestro equipo.</p>
+            <div id="selectedList" class="selected-list">Aún no has seleccionado números.</div>
+          </div>
+          <div class="total"><small>Total estimado</small><strong id="totalAmount">$0 COP</strong></div>
+        </div>
+        <div class="actions">
+          <button id="clearSelection" class="secondary" type="button">Limpiar selección</button>
+          <button id="whatsappBtn" class="cta whatsapp" type="button" disabled>Continuar por WhatsApp</button>
+        </div>
+      </div>
+      <div class="notice">Importante: la tabla muestra una distribución inicial fija de 75% disponibles y 25% no disponibles, generada para esta versión de la página. No está conectada a una base de datos ni se actualiza entre dispositivos. Antes de pagar, solicita por WhatsApp la confirmación de que tus números siguen disponibles. El estado real debe ser actualizado por el administrador del sorteo.</div>
+    </div>
+  </section>
+
+  <section id="reglas" style="background:#ecefe9">
+    <div class="wrap">
+      <div class="section-head">
+        <div><div class="eyebrow">Información del sorteo</div><h2>¿Cómo funciona la Lotería de Boyacá?</h2></div>
+        <p>Conoce la diferencia entre el número de tu selección y los datos oficiales del billete de lotería.</p>
+      </div>
+      <div class="lottery-brand">
+        <img class="lottery-logo" src="./assets/logo-loteria-boyaca.jpg" alt="Logotipo de la Lotería de Boyacá" loading="lazy">
+        <div><strong>Lotería de Boyacá</strong><small>Referencia oficial de resultados · Sitio institucional</small><a href="https://loteriadeboyaca.gov.co/" target="_blank" rel="noopener" style="font-size:12px;color:#176b39;font-weight:700">Consultar sitio oficial</a><br><a href="https://loteriadeboyaca.gov.co/wp-content/uploads/2025/11/Manual-de-Marca-Loteri%CC%81a-de-Boyaca%CC%81.pdf" target="_blank" rel="noopener" style="font-size:11px;color:#68736d">Manual oficial de identidad visual</a></div>
+      </div>
+      <div class="schedule">
+        <div class="schedule-pill"><small>DÍA DEL SORTEO ORDINARIO</small><strong>Sábados</strong></div>
+        <div class="schedule-pill"><small>HORA PROGRAMADA · CALENDARIO 2026</small><strong>10:30 p. m.</strong></div>
+        <div class="schedule-pill"><small>TRANSMISIÓN DEL PREMIO MAYOR · FAQ OFICIAL</small><strong>10:42 p. m.</strong></div>
+        <a class="secondary" href="https://loteriadeboyaca.gov.co/como-jugar/calendario-de-sorteos/" target="_blank" rel="noopener">Ver calendario oficial</a>
+      </div>
+      <p style="font-size:12px;color:var(--muted);line-height:1.6;margin:12px 0 20px">Hora de Colombia. El calendario oficial 2026 programa el sorteo los sábados a las 22:30 (10:30 p. m.). La sección de preguntas frecuentes de la entidad indica que la transmisión del Premio Mayor se realiza a las 10:42 p. m. Por eso se muestran ambos horarios, distinguiendo el inicio programado del momento de transmisión del Premio Mayor. Confirma posibles cambios en los canales oficiales antes de cada sorteo.</p>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3>Resultado oficial que sirve de referencia</h3>
+          <p>La Lotería de Boyacá publica un número de cuatro cifras (0000 a 9999) y una serie oficial de tres cifras. Nuestra rifa utiliza esos datos publicados como referencia para aplicar las reglas propias descritas aquí.</p>
+          <div class="rule"><b>Importante:</b> los números que el participante selecciona en esta página pertenecen exclusivamente a Paga Todo Para Todo. No son billetes, fracciones ni series oficiales de la Lotería de Boyacá.</div>
+        </article>
+        <article class="info-card">
+          <h3>Reglas propias de Paga Todo Para Todo</h3>
+          <p><b>1. Modalidad de 4 cifras:</b> gana la participación cuyo número coincida exactamente, en orden directo, con las cuatro cifras del premio mayor oficial.</p>
+          <p><b>2. Modalidad de 5 cifras:</b> gana la participación cuya combinación coincida con las cuatro cifras del premio mayor, más la última cifra de la serie oficial.</p>
+          <p>Estas son modalidades definidas por el organizador de esta rifa; no son modalidades oficiales de premiación de la Lotería de Boyacá.</p>
+        </article>
+      </div>
+      <div class="info-card" style="margin-top:18px">
+        <h3>Ejemplo ilustrativo (no corresponde a un resultado real)</h3>
+        <p>Supongamos que el resultado oficial del premio mayor fuera el número <b>4827</b> y la serie oficial fuera <b>136</b>.</p>
+        <div class="example">
+          <div><small>Modalidad 4 cifras</small><strong>4827</strong><p>Coincidir con las cuatro cifras en orden directo.</p></div>
+          <div><small>Modalidad 5 cifras</small><strong>48276</strong><p>Coincidir con 4827 y la última cifra de la serie (6).</p></div>
+        </div>
+        <p style="margin-top:14px">El resultado oficial de la Lotería de Boyacá será la referencia para determinar los ganadores. Consulta siempre el resultado y las condiciones publicadas para el sorteo correspondiente.</p>
+      </div>
+      <div class="notice">Paga Todo Para Todo es independiente y no es el sitio oficial de la Lotería de Boyacá; la marca institucional se muestra únicamente para identificar la fuente externa de resultados. La inclusión del nombre o referencia institucional no implica afiliación, patrocinio ni autorización. Antes de publicar o comercializar la rifa, el organizador debe obtener y cumplir las autorizaciones y requisitos legales aplicables en Colombia.</div>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Proceso sencillo</div><h2>¿Cómo participar?</h2></div></div>
+      <div class="steps">
+        <div class="step"><b>1</b><strong>Elige tus números</strong><p>Elige modalidad de 4 cifras o modalidad de 5 cifras; en esta última también escoges la terminación.</p></div>
+        <div class="step"><b>2</b><strong>Envía tu jugada</strong><p>Presiona “Continuar por WhatsApp”. Se abrirá un mensaje con tu selección y el total estimado.</p></div>
+        <div class="step"><b>3</b><strong>Confirma antes de pagar</strong><p>Espera la confirmación de disponibilidad y los datos de pago por parte de nuestro equipo.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="brand"><img src="./assets/logo-paga-todo.jpg" alt="Logo Paga Todo Para Todo" loading="lazy"><div><strong>PAGA TODO PARA TODO</strong><small>Atención por WhatsApp</small></div></div>
+    <div><small>WhatsApp Business: +57 301 043 2503<br>Toyota Camry 2027!!! · Valor por número: $30.000 COP</small></div>
+    <a href="https://loteriadeboyaca.gov.co/" target="_blank" rel="noopener">Sitio oficial Lotería de Boyacá</a>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const PRICE = 30000;
+  const WHATSAPP = "573010432503";
+  const PAGE_SIZE = 200;
+  let page = 0;
+  let search = "";
+  let mode = 4;
+  let pendingNumber = null;
+  const selected = new Map(); // key => {number, mode, suffix}
+
+  const money = value => "$" + value.toLocaleString("es-CO") + " COP";
+  const pad = n => String(n).padStart(4, "0");
+  // Distribución demostrativa fija: 25% de los números base en rojo.
+  // Sustituir por el inventario real antes de publicar.
+  const isAvailable = n => n % 4 !== 0;
+  const grid = document.getElementById("numberGrid");
+  const searchInput = document.getElementById("searchNumber");
+  const pageLabel = document.getElementById("pageLabel");
+  const suffixPanel = document.getElementById("suffixPanel");
+
+  function setMode(next) {
+    mode = next;
+    document.getElementById("mode4").classList.toggle("active", mode === 4);
+    document.getElementById("mode5").classList.toggle("active", mode === 5);
+    document.getElementById("mode4").setAttribute("aria-pressed", String(mode === 4));
+    document.getElementById("mode5").setAttribute("aria-pressed", String(mode === 5));
+    document.getElementById("modeHelp").textContent = mode === 4
+      ? "Selecciona números de cuatro cifras en orden directo."
+      : "Toca un número verde y después elige la última cifra de serie (0–9) para formar tu combinación de cinco cifras.";
+    pendingNumber = null;
+    render();
+  }
+
+  function renderSuffixPanel() {
+    if (mode !== 5 || pendingNumber === null) {
+      suffixPanel.classList.remove("open");
+      suffixPanel.innerHTML = "";
+      return;
+    }
+    suffixPanel.classList.add("open");
+    suffixPanel.innerHTML = `<strong>Elige la última cifra para ${pad(pendingNumber)}:</strong><div class="suffix-options">${Array.from({length:10},(_,d)=>`<button type="button" data-suffix="${d}" aria-label="Terminación ${d}">${d}</button>`).join("")}</div><p style="font-size:11px;color:var(--muted);margin:9px 0 0">La cifra elegida se compara con la última cifra de la serie oficial, según las reglas propias de esta rifa.</p>`;
+    suffixPanel.querySelectorAll("button").forEach(btn => btn.addEventListener("click", () => {
+      const suffix = Number(btn.dataset.suffix);
+      const key = `5-${pendingNumber}-${suffix}`;
+      if (selected.has(key)) selected.delete(key);
+      else selected.set(key, {number:pendingNumber, mode:5, suffix});
+      pendingNumber = null;
+      render();
+      updateSelection();
+    }));
+  }
+
+  function render() {
+    grid.innerHTML = "";
+    let numbers;
+    if (search.length === 4 && /^\d{4}$/.test(search)) {
+      numbers = [Number(search)];
+      pageLabel.textContent = "Resultado de búsqueda";
+    } else {
+      const start = page * PAGE_SIZE;
+      const end = Math.min(start + PAGE_SIZE, 10000);
+      numbers = Array.from({length:end-start}, (_,i)=>start+i);
+      pageLabel.textContent = `Página ${page+1} de ${Math.ceil(10000/PAGE_SIZE)}`;
+    }
+    numbers.forEach(n => {
+      const available = isAvailable(n);
+      const chosen4 = selected.has(`4-${n}`);
+      const hasChosen5 = [...selected.values()].some(x => x.mode === 5 && x.number === n);
+      const b = document.createElement("button");
+      b.type = "button";
+      b.textContent = pad(n);
+      b.className = "num " + ((mode === 4 && chosen4) || (mode === 5 && pendingNumber === n) || (mode === 5 && hasChosen5) ? "selected" : available ? "available" : "unavailable");
+      b.disabled = !available;
+      b.setAttribute("aria-label", `Número ${pad(n)}: ${available ? "disponible" : "no disponible"}`);
+      b.addEventListener("click", () => {
+        if (!available) return;
+        if (mode === 4) {
+          const key = `4-${n}`;
+          if (selected.has(key)) selected.delete(key);
+          else selected.set(key, {number:n, mode:4, suffix:null});
+          updateSelection();
+          render();
+        } else {
+          pendingNumber = pendingNumber === n ? null : n;
+          renderSuffixPanel();
+          renderGridOnly();
+        }
+      });
+      grid.appendChild(b);
+    });
+    document.getElementById("prevPage").disabled = page === 0 || search.length === 4;
+    document.getElementById("nextPage").disabled = page >= 49 || search.length === 4;
+    renderSuffixPanel();
+  }
+
+  function renderGridOnly() {
+    // Re-render buttons to reflect the pending number without clearing the suffix panel.
+    const buttons = [...grid.querySelectorAll("button")];
+    buttons.forEach(b => {
+      const n = Number(b.textContent);
+      const hasChosen5 = [...selected.values()].some(x => x.mode === 5 && x.number === n);
+      b.className = "num " + ((pendingNumber === n || hasChosen5) ? "selected" : isAvailable(n) ? "available" : "unavailable");
+    });
+  }
+
+  function updateSelection() {
+    const values = [...selected.values()].sort((a,b)=>a.number-b.number || a.mode-b.mode || (a.suffix??-1)-(b.suffix??-1));
+    document.getElementById("selectedCount").textContent = values.length;
+    document.getElementById("selectedList").textContent = values.length
+      ? values.map(x => x.mode === 4 ? `${pad(x.number)} (4 cifras)` : `${pad(x.number)}${x.suffix} (5 cifras)`).join(", ")
+      : "Aún no has seleccionado números.";
+    document.getElementById("totalAmount").textContent = money(values.length * PRICE);
+    document.getElementById("whatsappBtn").disabled = values.length === 0;
+  }
+
+  searchInput.addEventListener("input", e => {
+    search = e.target.value.replace(/\D/g,"").slice(0,4);
+    e.target.value = search;
+    page = 0;
+    pendingNumber = null;
+    render();
+  });
+  document.getElementById("clearSearch").addEventListener("click", () => { search="";searchInput.value="";page=0;render(); });
+  document.getElementById("prevPage").addEventListener("click", () => { page=Math.max(0,page-1);render(); });
+  document.getElementById("nextPage").addEventListener("click", () => { page=Math.min(49,page+1);render(); });
+  document.getElementById("mode4").addEventListener("click", () => setMode(4));
+  document.getElementById("mode5").addEventListener("click", () => setMode(5));
+  document.getElementById("clearSelection").addEventListener("click", () => { selected.clear();pendingNumber=null;render();updateSelection(); });
+  document.getElementById("whatsappBtn").addEventListener("click", () => {
+    const values = [...selected.values()].sort((a,b)=>a.number-b.number || a.mode-b.mode || (a.suffix??-1)-(b.suffix??-1));
+    if (!values.length) return;
+    const lines4 = values.filter(x=>x.mode===4).map(x=>pad(x.number));
+    const lines5 = values.filter(x=>x.mode===5).map(x=>`${pad(x.number)}${x.suffix}`);
+    const count = values.length;
+    const list = [];
+    if (lines4.length) list.push(`Modalidad 4 cifras (${lines4.length}):`, lines4.join(", "));
+    if (lines5.length) list.push(`Modalidad 5 cifras (${lines5.length}):`, lines5.join(", "));
+    const total = count * PRICE;
+    const message = [
+      "¡Hola! Quiero enviar mi jugada para la rifa de Paga Todo Para Todo.",
+      "Referencia del resultado ganador: Lotería de Boyacá (número oficial y serie).",
+      "",
+      ...list,
+      "",
+      `Detalle: ${count} ticket(s) × 30.000 COP cada uno`,
+      `Total: ${total.toLocaleString("es-CO")} COP (pesos colombianos)`,
+      "",
+      "Por favor, confirmen la disponibilidad y los datos de pago antes de realizar la transferencia."
+    ].join("\n");
+    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
+  });
+
+  render();
+  updateSelection();
+})();
+</script>
+</body>
+</html>
